@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage SchemaVersion="1.0"
+                    AppVersion="0.3.2"
+                    Name="AsterPlot"
+                    Description="星绘批打印 · AutoCAD 2010 / 2014 / 2018 / 2021 / 2022 / 2023 / 2024 x64"
+                    Author="Selfmade Print"
+                    ProductCode="{E03AB1E0-50AB-4456-B7F1-0056A7B976A5}"
+                    UpgradeCode="{1494B432-B574-471C-AF7B-9425D8AA928B}">
+  <!-- 2010 needs manual NETLOAD. Its entry records the user's selection.
+       Later releases load the DLL before the CUIX, from bottom to top. -->
+  <Components>
+    <RuntimeRequirements OS="Win64" Platform="AutoCAD*" SeriesMin="R18.0" SeriesMax="R18.0" />
+    <ComponentEntry AppName="AsterPlot-2010" ModuleName="./Contents/AsterPlot-2010.dll" />
+  </Components>
+  <Components>
+    <RuntimeRequirements OS="Win64" Platform="AutoCAD*" SeriesMin="R19.1" SeriesMax="R19.1" />
+    <ComponentEntry ModuleName="./Contents/AsterPlot.cuix" />
+    <ComponentEntry AppName="AsterPlot-2014" ModuleName="./Contents/AsterPlot-2014.dll" />
+  </Components>
+  <Components>
+    <RuntimeRequirements OS="Win64" Platform="AutoCAD*" SeriesMin="R22.0" SeriesMax="R22.0" />
+    <ComponentEntry ModuleName="./Contents/AsterPlot.cuix" />
+    <ComponentEntry AppName="AsterPlot-2018" ModuleName="./Contents/AsterPlot-2018.dll" />
+  </Components>
+  <Components>
+    <RuntimeRequirements OS="Win64" Platform="AutoCAD*" SeriesMin="R24.0" SeriesMax="R24.0" />
+    <ComponentEntry ModuleName="./Contents/AsterPlot.cuix" />
+    <ComponentEntry AppName="AsterPlot-2021" ModuleName="./Contents/AsterPlot-2021.dll" />
+  </Components>
+  <!-- Independent opt-ins for R24.1 and R24.2 use the R24.0 assembly. -->
+  <Components>
+    <RuntimeRequirements OS="Win64" Platform="AutoCAD*" SeriesMin="R24.1" SeriesMax="R24.1" />
+    <ComponentEntry ModuleName="./Contents/AsterPlot.cuix" />
+    <ComponentEntry AppName="AsterPlot-2022" ModuleName="./Contents/AsterPlot-2021.dll" />
+  </Components>
+  <Components>
+    <RuntimeRequirements OS="Win64" Platform="AutoCAD*" SeriesMin="R24.2" SeriesMax="R24.2" />
+    <ComponentEntry ModuleName="./Contents/AsterPlot.cuix" />
+    <ComponentEntry AppName="AsterPlot-2023" ModuleName="./Contents/AsterPlot-2021.dll" />
+  </Components>
+  <Components>
+    <RuntimeRequirements OS="Win64" Platform="AutoCAD*" SeriesMin="R24.3" SeriesMax="R24.3" />
+    <ComponentEntry ModuleName="./Contents/AsterPlot.cuix" />
+    <ComponentEntry AppName="AsterPlot-2024" ModuleName="./Contents/AsterPlot-2024.dll" />
+  </Components>
+</ApplicationPackage>

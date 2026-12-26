@@ -1,0 +1,9 @@
+<AsterPlotFrames version="1">
+  <Frame block="AP_SAMPLE_A3_030" paper="3" priority="2" pattern="A_C">
+    <Rect key="print" x1="0" y1="0" x2="420" y2="297" />
+    <Rect key="A" x1="271" y1="9" x2="329" y2="26" />
+    <Rect key="B" x1="331" y1="9" x2="369" y2="26" />
+    <Rect key="C" x1="136" y1="9" x2="269" y2="26" />
+    <Rect key="D" x1="371" y1="9" x2="411" y2="26" />
+  </Frame>
+</AsterPlotFrames>

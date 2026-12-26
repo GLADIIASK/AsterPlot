@@ -1,0 +1,42 @@
+# Local compilers, SDKs, packages and output
+/build/
+/dist/
+/sdk/
+/runtime/
+.venv/
+.vs/
+.vscode/
+**/bin/
+**/obj/
+__pycache__/
+*.py[cod]
+*.dll
+*.exe
+*.pyd
+*.pdb
+*.cuix
+*.mnr
+*.zip
+*.log
+*.tmp
+*.user
+.env*
+# Project drawings, personal settings and generated output
+*.dwg
+*.dwl*
+*.bak
+*.sv$
+*.dxf
+!examples/AsterPlot-Demo.dxf
+!examples/AsterPlot-Frames.dxf
+*.pdf
+*.ctb
+*.stb
+*.pc3
+*.shx
+*.ttf
+title-frames.xml
+minimum-scale.txt
+Testing Materials/
+checks/
+archive/
